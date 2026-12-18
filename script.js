@@ -27,9 +27,4 @@
       localStorage.setItem(storageKey, next);
     });
   }
-
-  const printBtn = document.getElementById('print-btn');
-  if (printBtn) {
-    printBtn.addEventListener('click', () => window.print());
-  }
 })();

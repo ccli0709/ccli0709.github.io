@@ -735,32 +735,3 @@ section:last-of-type {
     padding: 48px 0;
   }
 }
-
-/* Print / Save as PDF */
-@media print {
-  .site-header,
-  .hero-actions,
-  .icon-btn {
-    display: none !important;
-  }
-
-  body {
-    background: #ffffff;
-    color: #000000;
-    font-size: 11pt;
-  }
-
-  .card,
-  .timeline-item,
-  .highlight-box,
-  .edu-item,
-  .metric-card,
-  .contact-box {
-    box-shadow: none;
-    break-inside: avoid;
-  }
-
-  section {
-    padding: 24px 0;
-  }
-}
