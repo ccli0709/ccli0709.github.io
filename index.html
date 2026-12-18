@@ -1,117 +1,304 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>李政忠的小天地 | 工程師老爸的技術與生活日常</title>
+    <meta
+      name="description"
+      content="嗨，我是李政忠（1980年生，已婚育有二子）。投入資訊領域二十餘年，從寫程式、外派從零建廠到機房維運管理，目前也在中山大學財管碩專班進修中。"
+    />
+    <meta property="og:title" content="李政忠 | 工程師老爸的技術與生活日常" />
+    <meta
+      property="og:description"
+      content="20+ 年 IT 實戰：寫過系統、建過廠區機房，現在帶著團隊顧系統，也陪著兩個孩子長大。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ccli0709.github.io/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">李政忠 · ccli0709</a>
+        <nav class="nav-links" aria-label="主導覽列">
+          <a href="#about">關於我</a>
+          <a href="#journey">這二十年</a>
+          <a href="#notes">心境與成長</a>
+          <a href="#education">求學與進修</a>
+          <a href="#contact">找我聊聊</a>
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="切換深淺色主題"
+          >
+            🌙 深色
+          </button>
+        </nav>
+      </div>
+    </header>
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
-    <meta name="generator" content="Hugo 0.88.1">
-    <title>Starter Template · Bootstrap v5.1</title>
-
-    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/starter-template/">
-
-
-
-    <!-- Bootstrap core CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <!-- Favicons -->
-    <link rel="apple-touch-icon" href="https://getbootstrap.com/docs/5.1/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
-    <link rel="icon" href="https://getbootstrap.com/docs/5.1/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
-    <link rel="icon" href="https://getbootstrap.com/docs/5.1/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
-    <link rel="manifest" href="https://getbootstrap.com/docs/5.1/assets/img/favicons/manifest.json">
-    <link rel="mask-icon" href="https://getbootstrap.com/docs/5.1/assets/img/favicons/safari-pinned-tab.svg" color="#7952b3">
-    <link rel="icon" href="https://getbootstrap.com/docs/5.1/assets/img/favicons/favicon.ico">
-    <meta name="theme-color" content="#7952b3">
-
-
-    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
-        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
-
-
-
-    <style>
-        .bd-placeholder-img {
-            font-size: 1.125rem;
-            text-anchor: middle;
-            -webkit-user-select: none;
-            -moz-user-select: none;
-            user-select: none;
-        }
-
-        @media (min-width: 768px) {
-            .bd-placeholder-img-lg {
-                font-size: 3.5rem;
-            }
-        }
-    </style>
-
-
-    <!-- Custom styles for this template -->
-    <link href="starter-template.css" rel="stylesheet">
-</head>
-
-<body>
-
-    <div class="col-lg-8 mx-auto p-3 py-md-5">
-        <header class="d-flex align-items-center pb-3 mb-5 border-bottom">
-            <a href="/" class="d-flex align-items-center text-dark text-decoration-none">
-                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="32" class="me-2" viewBox="0 0 118 94"
-                    role="img">
-                    <title>ccli0709 - 鋼鐵漢堡爸</title>
-                    <img src="https://scontent.fkhh1-1.fna.fbcdn.net/v/t1.6435-9/104131704_10157539389821452_2988057493184431213_n.jpg?_nc_cat=102&ccb=1-5&_nc_sid=09cbfe&_nc_ohc=q8ic_lONgvIAX8Zb53o&_nc_ht=scontent.fkhh1-1.fna&oh=a8f0fe4e5e1da9a6760efd6543f6c54b&oe=61BB37FD"
-                        class="img-thumbnail" alt="ccli0709" style="width: 42px;">
-
-                </svg>
-                <span class="fs-4">鋼鐵漢堡爸</span>
-            </a>
-        </header>
-
-        <main>
-            <h1>我是守護漢漢和小堡的鋼鐵老爸</h1>
-            <p class="fs-5 col-md-8"></p>
-
-            <div class="mb-5">
-                <a href="https://www.facebook.com/ccli0709" target="_blank" class="btn btn-primary">
-                    <i class="fab fa-facebook-square mr-2"></i>我的臉書</a>
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-layout">
+            <div class="avatar-wrap">
+              <img
+                src="assets/avatar.jpg"
+                alt="李政忠大頭照"
+                class="avatar-img"
+                onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect width=%22120%22 height=%22120%22 fill=%22%230f766e%22/><text x=%2250%25%22 y=%2254%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22 font-size=%2242%22 font-weight=%22bold%22>忠</text></svg>';"
+              />
             </div>
-
-            <hr class="col-3 col-md-2 mb-5">
-
-            <div class="row g-5">
-                <div class="col-md-6">
-                    <h2>學習目標</h2>
-                    <p>Ready to beyond the starter template? Check out these open source projects that you can quickly
-                        duplicate to a new GitHub repository.</p>
-                    <ul class="icon-list">
-                        <li> SPRING BOOT </li>
-                        <li> ANGULAR </li>
-                        <li> IONIC </li>
-                        <li> GAME </li>
-                    </ul>
-                </div>
-
-                <div class="col-md-6">
-                    <h2>練習集</h2>
-                    <p>Read more detailed instructions and documentation on using or contributing to Bootstrap.</p>
-                    <ul class="icon-list">
-                        <li><a href="/angular/ng-forms/index.html">angular ng-forms</a></li>
-                    </ul>
-                </div>
+            <div>
+              <span class="hero-eyebrow">1980 · 工程師老爸 · 資訊主管 · 終身學習者</span>
+              <h1>嗨，我是李政忠</h1>
+              <p class="hero-subtitle">
+                白天守著機房與系統穩定，下班回歸家庭陪兩個孩子長大
+              </p>
+              <p class="hero-lead">
+                1980 年生，已婚，育有二子。投入資訊領域超過二十年，經歷過 17 年寫程式的日夜、外派集團公司從零蓋出整座廠區資訊環境的熱血，現在在中鋼公司資訊處擔任電腦作業課課長，帶著 11 位夥伴一起守住機房維運與風險底線。工作之餘，也在中山大學財管碩專班進修，幫自己換個角度看世界。
+              </p>
             </div>
-        </main>
-        <footer class="pt-5 my-5 text-muted border-top">
-            Created by ccli0709 &middot; &copy; 2021
-        </footer>
-    </div>
+          </div>
 
+          <div class="hero-actions">
+            <a href="mailto:ccli0709@gmail.com" class="btn btn-primary">寫信給我</a>
+            <a
+              href="https://www.facebook.com/ccli0709"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              >Facebook 日常</a
+            >
+            <a
+              href="https://github.com/ccli0709"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              >GitHub</a
+            >
+            <button id="print-btn" type="button" class="btn btn-secondary">
+              列印 / 存成 PDF
+            </button>
+          </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
-        crossorigin="anonymous"></script>
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-value">20+ 年</div>
+              <div class="metric-label">在資訊圈打滾的時間</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">17 年</div>
+              <div class="metric-label">從基層寫過來的系統開發</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">8 年</div>
+              <div class="metric-label">帶著團隊一起打仗</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">2 個寶貝</div>
+              <div class="metric-label">下班後最重要的專案</div>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      <section id="about">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-tag">About Me</div>
+            <h2 class="section-title">工作之外，我是這樣的人</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="card">
+              <h3>技術底子 × 務實性格</h3>
+              <p>
+                從小寫程式出身，習慣把事情拆解清楚、搞懂來龍去脈。後來轉做機房與維運管理，更在意「系統上線後好不好養、出事怎麼救」，少一點花俏，多一點踏實。
+              </p>
+            </article>
+            <article class="card">
+              <h3>跨界學財管的工程師</h3>
+              <p>
+                念了資工、資教所，現在跑去中山大學念財務管理碩專班。除了想補足商業與成本敏感度，也希望跟業務單位、財務部門聊天時，能真正聽懂彼此的語言。
+              </p>
+            </article>
+            <article class="card">
+              <h3>在「抓細節」與「放手」之間練習</h3>
+              <p>
+                在重視零失誤的環境待久了，以前總忍不住親自盯每個細節。這兩年當了爸爸也帶了更大團隊，慢慢學會建立檢核點、抓大放小，讓夥伴有發揮空間，自己也能留點心力給生活。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-</body>
+      <section id="journey">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-tag">My Journey</div>
+            <h2 class="section-title">這二十年的三段風景</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <h3 class="timeline-role">中鋼公司 · 資訊處 電腦作業課課長</h3>
+                <span class="timeline-period">2023.04 – 迄今（民國 112 年 04 月 – 迄今）</span>
+              </div>
+              <div class="timeline-org">帶著 11 位夥伴守住機房維運與系統監控</div>
+              <ul class="timeline-list">
+                <li>從寫程式轉戰基礎設施第一線，負責機房維運、主機資源管理與日常監控。</li>
+                <li>面對預算與人力緊縮的現實，試著用數據把風險講清楚、刪減低價值重複作業，把團隊力氣花在刀口上。</li>
+                <li>努力在「零失誤」跟「別讓同仁綁手綁腳」之間找平衡，透過清楚的流程與分層授權讓大家穩定成長。</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">機房維運</span>
+                <span class="tag">主機資源管理</span>
+                <span class="tag">風險控管</span>
+                <span class="tag">11人團隊</span>
+              </div>
+            </article>
 
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <h3 class="timeline-role">興達海基（中鋼集團）· 資訊組經理</h3>
+                <span class="timeline-period">2018.10 – 2023.04（民國 107 年 10 月 – 112 年 04 月）</span>
+              </div>
+              <div class="timeline-org">和 7 位夥伴從零蓋起一座廠的資訊系統</div>
+              <ul class="timeline-list">
+                <li>剛到職時現場什麼都沒有，時程又趕，我們 8 個人一邊盤點輕重緩急，一邊跟集團和協力廠商磨合。</li>
+                <li>一路把資訊機房、全廠網路、ERP、電子表單簽核到 MES 系統一步步建起來，看著廠區從荒地變成能穩定運作，至今還是最有成就感的一段記憶。</li>
+                <li>中後期經歷過產業逆風與導入意願低落的低潮，也學會怎麼在資源有限時穩住團隊士氣、坦誠向上溝通。</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">0→1 建廠</span>
+                <span class="tag">全廠網路與機房</span>
+                <span class="tag">ERP &amp; MES 導入</span>
+                <span class="tag">革命情感</span>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <h3 class="timeline-role">中鋼公司 · 資訊工程師 / 財會系統專案主管</h3>
+                <span class="timeline-period">2011.09 – 2018.10（民國 100 年 09 月 – 107 年 10 月）</span>
+              </div>
+              <div class="timeline-org">在大型 ERP 開發裡練就基本功</div>
+              <ul class="timeline-list">
+                <li>長期投入企業 ERP 與應用系統開發，摸透大型企業龐雜的商業邏輯與資料流。</li>
+                <li>曾擔任財會管理系統專案主管，帶領 8 人團隊跑需求訪談、協調人力與追進度，第一次體會到「寫對程式」跟「把專案做完」是兩回事。</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">ERP 系統開發</span>
+                <span class="tag">財會管理系統</span>
+                <span class="tag">8人專案團隊</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="notes">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-tag">Reflections</div>
+            <h2 class="section-title">走過高低起伏的幾點體會</h2>
+          </div>
+          <div class="two-col">
+            <article class="highlight-box">
+              <h3>最有成就感的一仗：興達海基從零起步</h3>
+              <p>
+                沒機房、沒網路、時程緊到不行，但 7 位同仁沒有人喊退。大家一起把優先序排出來，一關一關跟廠商與集團對接，最後看到全廠系統順利跑起來的那一刻，真的覺得一切辛苦都值了。
+              </p>
+            </article>
+            <article class="highlight-box">
+              <h3>最挫折的時候，學會務實守住底線</h3>
+              <p>
+                遇到產業環境不如預期、或組織嚴控預算導致舊系統難推汰換時，曾經也很有無力感。後來發現抱怨沒用，不如對內一對一聊開、拆解小目標穩住士氣；對外用數據量化風險，能守住的先守住，一步步把事情往前推。
+              </p>
+            </article>
+            <article class="highlight-box">
+              <h3>開發出身帶維運，少走很多冤枉路</h3>
+              <p>
+                寫過十幾年程式再來看機房與系統監控，比較能同理開發端與維運端各自的痛點，也更知道架構設計時該為未來的維護成本留多少餘裕。
+              </p>
+            </article>
+            <article class="highlight-box">
+              <h3>保持好奇，也保持彈性</h3>
+              <p>
+                工作二十年很容易變成「照慣例做」，去中山念財管、在生活中陪小孩重新認識世界，都是提醒自己別僵化、繼續保持學習胃口的方式。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-tag">Education</div>
+            <h2 class="section-title">求學與持續進修</h2>
+          </div>
+          <div class="edu-list">
+            <article class="edu-item">
+              <div class="edu-school">國立中山大學</div>
+              <div class="edu-dept">財務管理學系 碩士在職專班</div>
+              <span class="edu-note">進修中 · 學習用商業與財務視角看技術</span>
+            </article>
+            <article class="edu-item">
+              <div class="edu-school">國立高雄師範大學</div>
+              <div class="edu-dept">資訊教育研究所 碩士</div>
+            </article>
+            <article class="edu-item">
+              <div class="edu-school">私立逢甲大學</div>
+              <div class="edu-dept">資訊工程學系 學士</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container">
+          <div class="contact-box">
+            <div class="contact-info">
+              <h3>歡迎來交個朋友</h3>
+              <p>無論是聊系統架構、機房維運甘苦、財管進修，還是工程師奶爸日常，都歡迎聯繫。</p>
+            </div>
+            <div class="contact-links">
+              <a href="mailto:ccli0709@gmail.com" class="btn btn-primary">ccli0709@gmail.com</a>
+              <a
+                href="https://www.facebook.com/ccli0709"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                >Facebook</a
+              >
+              <a
+                href="https://github.com/ccli0709"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 李政忠 · Built with simplicity on GitHub Pages.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
