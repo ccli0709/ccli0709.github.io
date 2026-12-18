@@ -595,6 +595,32 @@ section:last-of-type {
   color: var(--accent);
 }
 
+.edu-period {
+  margin-top: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-faint);
+}
+
+.service-card {
+  margin-top: 16px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 20px;
+}
+
+.service-card .edu-period {
+  margin-top: 0;
+  color: var(--accent);
+}
+
 /* Contact */
 .contact-box {
   background: var(--bg-elevated);
